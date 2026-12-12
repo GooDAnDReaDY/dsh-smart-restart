@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.19
+
+### Security
+- `/dsh-smart-restart/restart` and `/cancel` no longer rely on the same-origin fence alone: `authorizeRequest()` defers to `connection.requestRejection` when the host exposes it, and falls back to loopback-only when it does not (#59). A LAN browser without DSH session rights can no longer restart the process.
+
+### Tests
+- Added `test/authorize-59.test.mjs`: core rejection blocks, core approval passes, a throwing check fails closed, missing service allows loopback only, cross-site/origin mismatches rejected.
+
 ## 0.1.18
 
 ### Refactoring & Hygiene
