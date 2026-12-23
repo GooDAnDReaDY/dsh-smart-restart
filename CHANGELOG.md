@@ -1,3 +1,8 @@
+## 0.1.23 (2026-12-24)
+
+### Fixed
+- No suppressed debug error when probing optional `middleware` on strict Cordis 0.3 contexts.
+
 ## 0.1.22 (2026-12-22)
 
 ### Fixed
