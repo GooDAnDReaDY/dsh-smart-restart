@@ -1,3 +1,10 @@
+## 0.1.24 (2026-12-24)
+
+### Added
+- Vendored internal `dsh-plugin-kit` 0.2.0 into `lib/kit/` (no runtime package dependency).
+- Standard product/internal files (`SECURITY.md`, `.editorconfig`, docs baseline/testing/deployment/threat model, CI workflow, PR template).
+- `scripts/dsh-plugin-check.mjs` standards/pack checker and `npm run check:self`.
+
 ## 0.1.23 (2026-12-24)
 
 ### Fixed

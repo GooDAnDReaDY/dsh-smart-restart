@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-smart-restart",
-  "version": "0.1.23",
+  "version": "0.1.24",
   "description": "Verified restart for DeepSeek Harness: restart without privileges, check that the harness really came back, report the verdict to the session that asked, and hand back what was left to do.",
   "license": "MIT",
   "type": "module",
@@ -11,13 +11,14 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "lib",
+    "lib/",
     "cordis.patch.yml",
     "LICENSE",
     "CHANGELOG.md",
     "README.md",
     "README.zh.md",
-    "README.ru.md"
+    "README.ru.md",
+    "SECURITY.md"
   ],
   "dsh": {
     "bundle": {
@@ -34,7 +35,8 @@
   "scripts": {
     "pack:check": "node scripts/pack-check.mjs",
     "pretest": "npm run pack:check && for f in lib/*.js; do node --check \"$f\" || exit 1; done",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "check:self": "node scripts/dsh-plugin-check.mjs --root ."
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
@@ -64,7 +66,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GooDAnDReaDY/dsh-smart-restart.git"
+    "url": "https://github.com/GooDAnDReaDY/dsh-smart-restart.git"
   },
   "homepage": "https://github.com/GooDAnDReaDY/dsh-smart-restart#readme",
   "bugs": {
@@ -74,6 +76,7 @@
     "access": "public"
   },
   "engines": {
+    "node": ">=22",
     "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   }
 }

@@ -3,4 +3,5 @@ node_modules/
 .worktrees/
 pnpm-lock.yaml
 .DS_Store
+openwiki/
 docs/plans/
